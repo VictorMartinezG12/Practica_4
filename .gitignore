@@ -2,3 +2,6 @@ venv/
 __pycache__/
 *.pyc
 .idea/
+.claude/
+doc/documentacion.md
+doc/informe_final.md
